@@ -247,5 +247,5 @@ https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
 
 ## Team
 
-Group 12 - Smart Healthcare Project
+Group 08 - Smart Healthcare Project
 
