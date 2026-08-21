@@ -244,10 +244,6 @@ This project was developed and trained entirely on a single local machine (a con
 - **Missing `README.md` and pinned environment file.** The README refers to a `README.md` file that is not included, and the submission does not provide a pinned dependency/environment file such as `requirements.txt`, so exact package versions used during local development are not guaranteed to be reproducible on another machine.
 - **Documentation ahead of implementation.** Some implementation details described in the report/documentation are not actually implemented in the submitted application, reflecting features that were planned but not completed within the project timeline.
 
-## Academic integrity
-
-The repository should contain the group's own clean, commented, readable, and executable work. Before submission, restart each notebook and run all cells from top to bottom, remove unused experimental cells, confirm that every graph and table is generated, and verify that the application opens without errors. Cite the Kaggle dataset and the original VGG and DenseNet research used in the final report.
-
 ## Dataset citation
 
 Paul Mooney, *Chest X-Ray Images (Pneumonia)*, Kaggle. Available at:
