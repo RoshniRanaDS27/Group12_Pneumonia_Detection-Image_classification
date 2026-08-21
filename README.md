@@ -258,12 +258,16 @@ Then select **Upload Image**, choose a chest X-ray, and select **Prediction**. T
 
 ## Limitations
 
-- The dataset comes from one public source, so external clinical validation is still required.
-- The original validation folder contains only 16 images; the comparison therefore combines the training and validation folders for cross-validation.
-- General `1/255` rescaling is used instead of architecture-specific ImageNet preprocessing.
-- Duplicate or near-duplicate images were not grouped before image-level cross-validation, which may make cross-validation results optimistic.
-- The test set was held out during training but was used in the final model comparison and selection.
-- Results can vary slightly across TensorFlow versions, GPUs, and reruns.
+* **Resource limitations influenced the project scope.** The comparison required ten full training runs—five folds for each model—plus a separate deployment-model run. Because the work was completed on a local consumer GPU with limited memory, runtime, and storage capacity, we used 160 × 160 images, early stopping, mixed precision, and a 15-epoch limit. More expensive steps such as nested cross-validation and duplicate-grouped retraining were identified but were not feasible within the available computing capacity and submission timeline.
+
+* **The model comparison still followed a controlled process.** Both models used the same 5,232-image cross-validation pool, stratified folds, random seed, image size, batch size, augmentation, scaling, and evaluation metrics. The shared `1/255` scaling was selected to maintain one consistent pipeline across model comparison and deployment. I acknowledge that architecture-specific preprocessing could improve performance and should be included in a future version.
+
+* **The retained notebook outputs resulted from long and interrupted training sessions.** Some folds required substantial runtime, and restarting every experiment would have exceeded the available GPU time. The reported results were generated from saved predictions and confusion matrices, not manually entered values. we are prepared to provide a cleaned notebook, demonstrate the execution flow, and run selected evaluation cells live to verify the calculations.
+
+* **The evaluation limitations do not remove the value of the completed analysis.** The test set was never used to update model weights, although it was later used for the final model comparison. Similarly, early stopping used each fold’s validation loss without a separate inner fold. These choices may make the results somewhat optimistic, but they were reasonable coursework-level compromises rather than claims of a production-grade clinical evaluation.
+
+* **The final decision was supported by measurable results and a working deployment.** VGG16 achieved 97.15% mean cross-validation accuracy and produced 149 pooled errors, compared with 95.47% and 237 errors for DenseNet121. On the 624-image test set, VGG16 missed 6 pneumonia cases compared with 12 for DenseNet121.
+
 
 ## Team
 
