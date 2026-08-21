@@ -20,7 +20,6 @@ This project classifies chest X-ray images as **NORMAL** or **PNEUMONIA** using 
 | `ML_CODE_ROSHNI.ipynb` | Trains the final VGG16 deployment model and saves it as `chest_xray_VGG16_Model.h5`. |
 | `App.py` | PyQt5 desktop application for uploading a chest X-ray and displaying the prediction. |
 | `chest_xray_VGG16_Model.h5` | Trained VGG16 model loaded by `App.py`. |
-| `best_densenet121.keras` | Best DenseNet121 checkpoint generated during training. |
 | `giphy-downsized-large.gif` | Animation displayed by the desktop application. |
 | `Demo final.mp4` | Project demonstration video. |
 | `Datasets_Chest_xrays/` | Local dataset directory. The images should be downloaded from Kaggle rather than committed to GitHub. |
