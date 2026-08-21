@@ -43,8 +43,7 @@ Pneumonia_Detection_Project/
 |-- VGG16_DenseNet121_Comparison_GPU_Optimized_Roshni.ipynb
 |-- chest_xray_VGG16_Model.h5
 |-- giphy-downsized-large.gif
-|-- patient.png
-`-- Datasets_Chest_xrays/
+|-- Datasets_Chest_xrays/
     |-- train/
     |   |-- NORMAL/
     |   `-- PNEUMONIA/
