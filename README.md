@@ -265,7 +265,7 @@ Then select **Upload Image**, choose a chest X-ray, and select **Prediction**. T
 
 * **The evaluation limitations do not remove the value of the completed analysis.** The test set was never used to update model weights, although it was later used for the final model comparison. Similarly, early stopping used each fold’s validation loss without a separate inner fold. These choices may make the results somewhat optimistic, but they were reasonable coursework-level compromises rather than claims of a production-grade clinical evaluation.
 
-* **The final decision was supported by measurable results and a working deployment.** VGG16 achieved 97.15% mean cross-validation accuracy and produced 149 pooled errors, compared with 95.47% and 237 errors for DenseNet121. On the 624-image test set, VGG16 missed 6 pneumonia cases compared with 12 for DenseNet121.
+* **The final decision was supported by measurable results and a working deployment.** VGG16 achieved 97.15% mean cross-validation accuracy and produced 149 pooled errors, compared with 95.47% and 237 errors for DenseNet121. On the 624-image test set, VGG16 missed 6 pneumonia cases compared with 12 for DenseNet121. These results support the coursework level model choice but are not presented as a production-grade clinical benchmark.
 
 
 ## Team
