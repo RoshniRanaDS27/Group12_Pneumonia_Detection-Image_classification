@@ -257,7 +257,7 @@ Then select **Upload Image**, choose a chest X-ray, and select **Prediction**. T
 
 ## Limitations
 
-* **Resource limitations influenced the project scope.** The comparison required ten full training runs—five folds for each model—plus a separate deployment-model run. Because the work was completed on a local consumer GPU with limited memory, runtime, and storage capacity, we used 160 × 160 images, early stopping, mixed precision, and a 15-epoch limit. More expensive steps such as nested cross-validation and duplicate-grouped retraining were identified but were not feasible within the available computing capacity and submission timeline.
+* **Resource limitations influenced the project scope.** The comparison required ten full training runs—five folds for each model plus a separate deployment-model run. Because the work was completed on a local consumer GPU with limited memory, runtime, and storage capacity, we used 160 × 160 images, early stopping, mixed precision, and a 15-epoch limit. More expensive steps such as nested cross-validation and duplicate-grouped retraining were identified but were not feasible within the available computing capacity and submission timeline.
 
 * **The model comparison still followed a controlled process.** Both models used the same 5,232-image cross-validation pool, stratified folds, random seed, image size, batch size, augmentation, scaling, and evaluation metrics. The shared `1/255` scaling was selected to maintain one consistent pipeline across model comparison and deployment. I acknowledge that architecture-specific preprocessing could improve performance and should be included in a future version.
 
